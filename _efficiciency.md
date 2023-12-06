@@ -1,0 +1,3 @@
+# Computational efficiency
+We assessed the computational efficiency of CGRphylo against Clustal-Omega for multiple sequence alignments (MSA). CGRphylo processed 69 SARS-CoV-2 genomes 5 times faster than Clustal-Omega. For a Dataset of 106 genomes, CGRphylo outpaced Clustal-Omega by a remarkable 13.7 times. In the context of MSA, the computational cost increases as additional sequences require pairwise comparisons with all other sequences, making the process more computationally intensive as the dataset grows. However, this is not the case for CGRphylo. The addition of one sequence simply requires the addition of one frequency matrix calculation and distance calculations are not computationally expensive.
+
